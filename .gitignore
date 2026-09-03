@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.db
+
+# Node
+node_modules/
+dist/
+
+# AI 工具与会话产物（如需公开实验过程的聊天记录，可自行放行并整理）
+.omc/
+.playwright-mcp/
+.specstory/
